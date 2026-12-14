@@ -8,6 +8,10 @@ Admin Analytics Dashboard provides a centralized interface for reviewing busines
 
 The application uses React Context API for shared state management and browser LocalStorage for supported data persistence. It does not require a backend service to explore its demo functionality.
 
+## Live Demo
+
+🚀 [View Live Admin Analytics Dashboard](https://admin-analytics-dashboard-alpha.vercel.app)
+
 ## Highlights
 
 - **Six-page dashboard:** Overview, Customers, Orders, Products, Analytics, and Settings.
